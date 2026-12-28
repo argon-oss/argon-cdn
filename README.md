@@ -11,7 +11,7 @@ Static brand resources and assets for [Argon OSS](https://github.com/argon-oss),
 | jsDelivr (latest `main`) | `https://cdn.jsdelivr.net/gh/argon-oss/argon-cdn@main/<path>` |
 | GitHub Pages | `https://argon-oss.github.io/argon-cdn/<path>` |
 
-Pin a commit or tag for stable references. Release tags follow `vX.Y.Z`.
+Pin a commit or tag for stable references. Release tags follow `vX.Y.Z`; the current pinned tag used by all Argon OSS sites is `v2` (`@v1` points at the first avatar revision and is kept for history).
 
 ## Avatars
 
